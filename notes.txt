@@ -1,0 +1,53 @@
+===========================================
+  Experiment 1 - Git Version Control Notes
+===========================================
+
+# Step 1: Initialize Git Repository
+  git init
+  --> Creates a hidden .git folder to track changes
+
+# Step 2: Configure Git
+  git config --global user.name "Your Name"
+  git config --global user.email "you@example.com"
+  --> Sets identity for commits
+
+# Step 3: Add Files to Staging
+  git status           --> Check untracked/modified files
+  git add .            --> Stage all files
+  git add main.java    --> Stage specific file
+
+# Step 4: Commit Changes
+  git commit -m "Initial commit: added main.java and notes.txt"
+  --> Saves a snapshot of the project
+
+# Step 5: Push to GitHub
+  git remote add origin https://github.com/username/repo.git
+  git push -u origin main
+
+# Step 6: Create Branches
+  git branch feature-update   --> Create feature branch
+  git checkout feature-update --> Switch to feature branch
+  git checkout -b bug-fix      --> Create and switch to bug-fix branch
+
+# Step 7: Merge Branches
+  git checkout main            --> Switch back to main
+  git merge feature-update     --> Merge feature branch into main
+  git merge bug-fix            --> Merge bug-fix branch
+
+# Step 8: Resolve Merge Conflicts
+  --> If conflict occurs, Git marks files like:
+  <<<<<<< HEAD
+  Your changes
+  =======
+  Incoming changes
+  >>>>>>> feature-update
+  --> Manually edit, then:
+  git add <conflicted-file>
+  git commit -m "Resolved merge conflict"
+
+# Useful Commands Summary:
+  git log --oneline    --> View commit history
+  git diff             --> See file differences
+  git branch           --> List all branches
+  git clone <url>      --> Clone a remote repo
+===========================================
